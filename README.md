@@ -2,14 +2,14 @@
 
 **ERP Specialist & Data Analyst** | Python × SQL × Process Automation
 
-I am an ERP Specialist managing HR database operations and Odoo systems for a **7,000+ employee** major construction company in Egypt. I actively leverage modern AI tools to write Python scripts and SQL queries, turning repetitive manual data cleaning tasks into efficient automated workflows.
+I am an ERP Specialist managing HR database operations and Odoo systems for a **7,000+ employee** major construction company in Egypt. Backed by a B.Sc. in Finance & Investment, I actively leverage modern AI tools to write Python scripts and SQL queries, turning repetitive manual data cleaning tasks into efficient automated workflows.
 
 🌐 **[Visit My Live Portfolio Website](https://anas9906.github.io/)**
 
 ---
 
 ## 🔧 Tech Stack
-`Python` `SQL` `Pandas` `Openpyxl` `Odoo ERP` `Streamlit` `PostgreSQL` `Looker Studio`
+`Python` `SQL` `Pandas` `Openpyxl` `Odoo ERP` `Oracle Fusion` `Streamlit` `PostgreSQL` `Data Cleaning`
 
 ## 📊 Featured Projects
 
@@ -27,7 +27,7 @@ Collaborative team project analyzing graduate skill gaps against employer requir
 
 ## 📈 Currently Learning
 - **Advanced SQL:** Window Functions, CTEs, PostgreSQL (ALX Data Analytics Track)
-- **Data Visualization:** Business Intelligence dashboards via Looker Studio & Power BI
+- **Data Viz & BI:** Business Intelligence dashboarding principles
 - **AI Automation:** Leveraging LLM assistants to accelerate ETL scripting
 
 ## 🥋 Beyond the Screen
