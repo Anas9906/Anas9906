@@ -31,7 +31,7 @@ Collaborative team project analyzing graduate skill gaps against employer requir
 - **AI Automation:** Leveraging LLM assistants to accelerate ETL scripting
 
 ## 🥋 Beyond the Screen
-Outside of writing queries and scripts, I am a dedicated martial arts and bodybuilding practitioner with over a decade of commitment to physical training—applying the exact same principles of consistency and daily discipline to data engineering as I do to physical stamina.
+Outside of writing queries and scripts, I am a dedicated martial arts and sports practitioner with a commitment to physical training—applying the exact same principles of consistency and daily discipline to digital work as I do to physical stamina.
 
 ## 📫 Connect
 [![Website](https://img.shields.io/badge/Portfolio-0b0f19?style=for-the-badge&logo=github&logoColor=white)](https://anas9906.github.io/)
